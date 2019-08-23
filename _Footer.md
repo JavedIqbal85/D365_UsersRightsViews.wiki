@@ -1,1 +1,1 @@
-Dynamics 365 Users Rights Views in Action
+Dynamics 365 Users Rights Views in Action works for V9.1
